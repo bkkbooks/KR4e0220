@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0220/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0220_WYG_000-1a, image: WYG1291/WYG1291-0193a.png}
+body:
+  text: 宗伯集别集類五明提要臣等謹案宗伯集十巻明孫繼臯撰繼臯字以徳無錫人萬厯甲戌進士第一人歴官至吏部侍郎當陳太后梓宫發引時神宗稱疾不肯送繼臯疏争忤㫖及三殿災大臣自陳皆慰留獨繼臯致仕去後追贈禮部尚書此編題曰宗伯集從所贈官也凡雜文九巻詩一巻第二巻末有其子源文跋語稱其父生平不敢自居於名以故諫草都焚篋中祇存辭疏十八又求得其三其留中者無從覓稿即其他著述亦多不存今所刻碑銘志傳之文皆源文雜得之其子若孫暨朽緘敗扇與行於世者云云故集中所録多應制及酬贈之作然當繼臯之時士習佻而文體亦弊七子之風未艾三袁之焰方新或棘句鉤章或矜竒弔詭操觚者出此入彼大抵隨波而靡繼臯詩文獨雍容恬雅有承平臺閣之遺風亦可謂不移於俗矣乾隆四十五年三月恭校上總􅛞官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:a3e641b52c169030eaf269aa2052a2929f06588d248e1a0fea7fec932a36e55d
+metadata:
+  title: 宗伯集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:26:33.727056'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0220/KR4e0220_000.txt
+hash: sha256:a3a471b1fbd21c32e1dca96ff3bbb176493cb643e2adb28ffe51d2ebba5a51bc
